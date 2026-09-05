@@ -15,7 +15,7 @@ The calendar dynamically displays the **current month, date, day, and year** wit
 - ⚡ Dynamic date using JavaScript
 - 🎨 Clean and simple UI
 - 📱 Responsive design
-- 🚫 No external libraries required
+- 🚫 No external libraries required for this project
 
 ---
 
